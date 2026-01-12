@@ -1,0 +1,14 @@
+# JMeter结果文件
+results/
+*.jtl
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# IDE
+.idea/
+.vscode/
+*.iml

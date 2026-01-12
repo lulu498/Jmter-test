@@ -1,0 +1,48 @@
+# ========================================
+# JMeter 性能优化配置示例
+# 复制到 JMETER_HOME/bin/jmeter.properties
+# ========================================
+
+# 堆内存设置 (在 jmeter.bat 中设置)
+# set HEAP=-Xms1g -Xmx4g -XX:MaxMetaspaceSize=256m
+
+# 结果文件配置
+jmeter.save.saveservice.output_format=csv
+jmeter.save.saveservice.response_data=false
+jmeter.save.saveservice.samplerData=false
+jmeter.save.saveservice.requestHeaders=false
+jmeter.save.saveservice.responseHeaders=false
+jmeter.save.saveservice.assertion_results_failure_message=true
+jmeter.save.saveservice.successful=true
+jmeter.save.saveservice.label=true
+jmeter.save.saveservice.code=true
+jmeter.save.saveservice.message=true
+jmeter.save.saveservice.threadName=true
+jmeter.save.saveservice.time=true
+jmeter.save.saveservice.timestamp_format=ms
+jmeter.save.saveservice.bytes=true
+jmeter.save.saveservice.sent_bytes=true
+jmeter.save.saveservice.url=true
+jmeter.save.saveservice.latency=true
+jmeter.save.saveservice.connect_time=true
+
+# HTTP采样器优化
+httpclient4.retrycount=0
+httpclient.timeout=30000
+http.socket.timeout=30000
+http.connection.timeout=10000
+
+# 线程优化
+httpsampler.max_redirects=5
+httpsampler.max_frame_depth=5
+
+# 分布式测试配置
+#remote_hosts=192.168.1.101,192.168.1.102
+#server.rmi.ssl.disable=true
+#client.rmi.localport=0
+#server.rmi.localport=1099
+
+# 报告生成配置
+jmeter.reportgenerator.overall_granularity=60000
+jmeter.reportgenerator.apdex_satisfied_threshold=500
+jmeter.reportgenerator.apdex_tolerated_threshold=1500
